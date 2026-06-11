@@ -1,8 +1,8 @@
 {
   "name": "mcp-search-console",
   "displayName": "Search Console MCP",
-  "version": "0.3.0",
-  "description": "Connect Google Search Console to Claude Code. Query SEO data, inspect URLs, audit indexing, and identify content opportunities through natural language.",
+  "version": "0.4.0",
+  "description": "Connect Google Search Console to Claude Code. Query SEO data, inspect URLs, audit indexing, and identify content opportunities through natural language. Includes SEO, GEO, AEO audit skills, keyword rank tracker, and a full visual dashboard generator.",
   "author": {
     "name": "Amin Foroutan"
   },
